@@ -1,6 +1,14 @@
 Welcome to the **FieldWorkApp** wiki!
 
-Motivation
+# The FieldWorkApp
+- A web app monitor
+- Eventually consistent.
+- Include Field operations to-and-from the OADA-API.
+- Scalable to multiple peers.
+- Real-time updates via WebSockets.
+- User-friendly and intuitive interface.
+
+## Motivation
 The FieldWorkApp is a web app to monitor (and eventually consistent) the field operations status to-and-from OADA API. 
 
 ## The FieldWorkApp Features
@@ -10,6 +18,8 @@ The FieldWorkApp is a web app to monitor (and eventually consistent) the field o
 * Manages **Operations** on top of the fields. The FWA defines a status of the field in the operation.
 * Updates in real-time all connected devices.
 * Monitors progress among devices and fields.
+
+
 
 ## How to use it
 
