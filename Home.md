@@ -16,3 +16,20 @@ The FieldWorkApp is a web app to monitor (and eventually consistent) the field o
 <p align="center">
   <img height="500" src="https://raw.githubusercontent.com/OpenATK/fieldworkapp/master/images/screenshot_fwa.png">
 </p>
+
+
+> **Components:**
+
+> 1. **WebSockets** [1]: Interactive communication session between the user's browser and a server.
+> 2. **Oada Cache Library** [2]: Framework that connects directly to the database/processing engine.
+> 3. **Fields-module** [3]: Fields Module host in an OADA-compliant server.
+
+----------
+
+### References:
+ * [1] https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
+ * [2] https://www.npmjs.com/package/@oada/oada-cache
+ * [3] https://www.npmjs.com/package/@oada/fields-module
+
+
+ © [OpenATK](https://github.com/OpenATK)
