@@ -27,10 +27,14 @@ The FieldWorkApp is a web app to monitor (and eventually consistent) the field o
   <img height="500" src="https://raw.githubusercontent.com/OpenATK/fieldworkapp/master/images/screeshot-fwa.png">
 </p>
 
+
+
 ## How to use it (Video)
 <p align="center">
   <img height="500" src="https://www.youtube.com/watch?v=UnBN7haiZ4E">
 </p>
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=UnBN7haiZ4E)
 
 > **Components:**
 
